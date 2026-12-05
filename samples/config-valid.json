@@ -1,0 +1,8 @@
+{
+  "system_address": "0xfffffffffffffffffffffffffffffffffffffffe",
+  "beacon_roots_address": "0x000F3df6D732807Ef1319fB7B8bB8522d0Beac02",
+  "history_storage_address": "0x0000F90827F1C53a10cb7A02335B175320002935",
+  "history_buffer_length": 8191,
+  "history_serve_window": 8191,
+  "blockhash_serve_window": 256
+}
