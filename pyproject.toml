@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "history-contract-check"
+version = "0.1.0"
+description = "Check synthetic beacon-root and history-storage logs against the EIP-4788 and EIP-2935 rings."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+keywords = ["eip-4788", "eip-2935", "beacon", "history", "ethereum", "json", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+history-contract-check = "history_contract_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/history-contract-check"
+Repository = "https://github.com/bde-labs/history-contract-check"
+Issues = "https://github.com/bde-labs/history-contract-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["history_contract_check*"]

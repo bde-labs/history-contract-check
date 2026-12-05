@@ -1,0 +1,41 @@
+{
+  "contract": "history_storage",
+  "activation_block": 1,
+  "events": [
+    {
+      "op": "block",
+      "number": 20001,
+      "parent_hash": "0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    {
+      "op": "get",
+      "calldata": "0x0000000000000000000000000000000000000000000000000000000000004e20",
+      "claim": "hash:0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    {
+      "op": "get",
+      "calldata": "0x0000000000000000000000000000000000000000000000000000000000002e22",
+      "claim": "zero"
+    },
+    {
+      "op": "get",
+      "calldata": "0x0000000000000000000000000000000000000000000000000000000000002e21",
+      "claim": "revert"
+    },
+    {
+      "op": "get",
+      "calldata": "0x0000000000000000000000000000000000000000000000000000000000004e21",
+      "claim": "revert"
+    },
+    {
+      "op": "get",
+      "calldata": "0x0000000000000000000000000000000000000000000000000000000000004e22",
+      "claim": "revert"
+    },
+    {
+      "op": "get",
+      "calldata": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "claim": "revert"
+    }
+  ]
+}

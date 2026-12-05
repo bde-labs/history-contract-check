@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+set -eu
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1
+python3 -B -m unittest discover -s tests
+python3 -B -m history_contract_check events samples/beacon-valid.json
+python3 -B -m history_contract_check events samples/history-window-valid.json
+python3 -B -m history_contract_check events samples/history-bootstrap-valid.json
+python3 -B -m history_contract_check config samples/config-valid.json
+if find . \( -name __pycache__ -o -name '*.pyc' \) -print | grep -q .; then
+    echo 'bytecode artifacts found' >&2
+    exit 1
+fi

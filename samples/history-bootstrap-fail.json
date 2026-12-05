@@ -1,0 +1,26 @@
+{
+  "contract": "history_storage",
+  "activation_block": 32,
+  "events": [
+    {
+      "op": "block",
+      "number": 32,
+      "parent_hash": "0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    {
+      "op": "get",
+      "calldata": "0x000000000000000000000000000000000000000000000000000000000000001f",
+      "claim": "zero"
+    },
+    {
+      "op": "get",
+      "calldata": "0x000000000000000000000000000000000000000000000000000000000000001e",
+      "claim": "hash:0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    {
+      "op": "get",
+      "calldata": "0x0000000000000000000000000000000000000000000000000000000000000020",
+      "claim": "zero"
+    }
+  ]
+}
